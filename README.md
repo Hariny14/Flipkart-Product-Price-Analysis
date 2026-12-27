@@ -40,7 +40,7 @@ The cleaned dataset is not included in this repository because of its file size.
 - Average discount by category.
 
 ## Power BI Dashboard
-[Flipkart Power BI Dashboard](Dashboard/dashboard_preview.png)
+![Flipkart Power BI Dashboard](dashboard_preview.png)
 
 The dashboard includes:
 
